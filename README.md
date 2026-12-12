@@ -15,4 +15,4 @@ Engineer with an MSc in Biomedical Engineering and an MSc in Electronics Enginee
 
 ## Tools
 
-Python (pandas, scikit-learn, TensorFlow), R (Shiny, lme4), SQL, Git, Google Colab.
+Python (pandas, scikit-learn, TensorFlow), R (Shiny, lme4), Git, Google Colab.
